@@ -78,3 +78,48 @@ html.tk header input,html.tk header select{height:40px;padding:0 12px;border:1px
 html.tk main{width:auto;max-width:1334px;margin:16px auto;padding:0 16px}html.tk .card,html.tk .empty{border:1px solid #dedbd8;border-radius:10px;box-shadow:none}
 html.tk .top h2{font-size:30px}
 }
+
+/* בדיקת קוטר אגזוז לפי מפל לחץ (V13) */
+.exhaust-dialog{width:min(820px,100%)}
+.exhaust-fields{grid-template-columns:repeat(3,1fr)}
+.exhaust-fields label{align-content:space-between}
+.exhaust-fields label:last-child{grid-column:auto}
+.exhaust-pants{margin:0 0 12px;padding:10px;background:#f6f4f3;border-radius:11px}
+.exhaust-pants-on{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer}
+.exhaust-pants-on input{width:20px;height:20px;accent-color:#b8232f}
+.exhaust-pants-fields{margin:10px 0 0}.exhaust-pants-fields[hidden]{display:none}
+.exhaust-pants-fields label:last-child{grid-column:auto}
+.exhaust-ok,.exhaust-bad{grid-column:1/-1;font-weight:700;line-height:1.5}
+.exhaust-result>.exhaust-ok{background:#eaf6ee;border-color:#b5dcc0;color:#17603a}
+.exhaust-result>.exhaust-bad{background:#fdecec;border-color:#efb9b9;color:#a11d27}
+.exhaust-break{grid-column:1/-1;width:100%;border-collapse:collapse;font-size:14px}
+.exhaust-break td{padding:6px 8px;border-bottom:1px solid #e6e3e0}.exhaust-break td:last-child{text-align:left;white-space:nowrap}
+@media(max-width:680px){.exhaust-fields{grid-template-columns:1fr}}
+.exhaust-result .exhaust-break b{display:inline;font-size:15px;margin:0}
+.exhaust-result>.exhaust-draw{grid-column:1/-1;background:#fff;padding:10px}
+.exhaust-result .exhaust-draw>b{font-size:15px;margin:0 0 6px}
+.exhaust-svg{display:block;width:100%;height:auto;font-family:inherit}
+.exhaust-dialog{width:min(980px,100%)}
+.exhaust-fields{grid-template-columns:repeat(4,1fr)}
+.exhaust-adv{margin:0 0 12px;padding:10px 12px;border:1px solid #dedbd8;border-radius:11px}
+.exhaust-adv>summary{cursor:pointer;font-weight:700;color:#5f656d}
+.exhaust-adv[open]>summary{margin-bottom:10px}
+.exhaust-adv .exhaust-fields{grid-template-columns:repeat(3,1fr)}
+.exhaust-result{grid-template-columns:repeat(3,1fr)}
+.exhaust-result small{display:block;margin-top:4px;font-size:12px;color:#5f656d}
+.exhaust-more{grid-column:1/-1;justify-self:start;min-height:40px;padding:8px 16px}
+.exhaust-break[hidden]{display:none}
+@media(max-width:680px){.exhaust-fields,.exhaust-adv .exhaust-fields,.exhaust-result{grid-template-columns:1fr}}
+.exhaust-zones{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.exhaust-zones>div{position:relative;border:1px solid #dedbd8;border-radius:10px;padding:8px 10px 8px 8px;padding-inline-start:40px;background:#fbfaf9}
+.exhaust-zones i{position:absolute;inset-inline-start:8px;top:8px;width:24px;height:24px;border-radius:50%;background:#b8232f;color:#fff;font:700 14px/24px Arial;text-align:center}
+.exhaust-result .exhaust-zones b{font-size:14px;margin:0}
+.exhaust-result .exhaust-zones span{font-size:12px;color:#5f656d;margin-top:2px}
+.exhaust-zones em{display:block;font-style:normal;font-weight:700;font-size:12.5px;color:#1e2226;margin-top:4px}
+.exhaust-sum{margin:8px 0 0;font-size:13px;color:#5f656d;text-align:center}
+.exhaust-shaft{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:14px;align-items:center}
+.exhaust-shaft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px}
+.exhaust-shaft li{display:flex;gap:8px;align-items:flex-start;line-height:1.4}
+.exhaust-shaft li i{flex:none;width:16px;height:12px;margin-top:4px;border:1px solid #3b4047}
+.exhaust-shaft .exhaust-min{font-weight:700;font-size:16px;margin-top:6px}.exhaust-shaft .exhaust-hint{color:#8a5a16;font-size:13px}
+@media(max-width:680px){.exhaust-zones{grid-template-columns:1fr 1fr}.exhaust-shaft{grid-template-columns:1fr}}
